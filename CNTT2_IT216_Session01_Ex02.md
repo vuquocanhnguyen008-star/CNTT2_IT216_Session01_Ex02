@@ -11,8 +11,7 @@
 - **Tổng thanh toán:** 116.000đ + 7.000đ = **123.000đ**.
 
 ## Bước 2: User flow 
-![alt text](image.png)
-
+<img width="445" height="468" alt="image" src="https://github.com/user-attachments/assets/2e71d397-b790-4658-a170-964b4b1a80b1" />
 
 ## Bước 3: Wireframe màn hình "Xem lại giỏ" (đen, trắng, xám, chữ tiếng Việt)
 
